@@ -1,0 +1,43 @@
+:root {
+  --renk-ana: #2b59c3;
+  --renk-tehlike: #c0392b;
+  --renk-arka: #f6f7fb;
+  --renk-yazi: #222;
+  font-family: system-ui, sans-serif;
+  color: var(--renk-yazi);
+  background: var(--renk-arka);
+}
+
+body { margin: 0; }
+a { color: var(--renk-ana); text-decoration: none; }
+
+.sayfa { min-height: 100vh; display: flex; flex-direction: column; }
+.icerik { flex: 1; max-width: 1100px; width: 100%; margin: 0 auto; padding: 24px; box-sizing: border-box; }
+
+.header { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: white; box-shadow: 0 1px 4px #0001; }
+.logo { font-weight: 700; font-size: 20px; }
+.footer { text-align: center; padding: 16px; color: #777; font-size: 14px; }
+
+.urun-listesi { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.urun-karti { background: white; border-radius: 8px; padding: 12px; box-shadow: 0 1px 4px #0001; }
+.urun-karti img { width: 100%; border-radius: 6px; }
+.fiyat { font-weight: 700; font-size: 18px; }
+
+.kategori-filtre { display: flex; gap: 8px; margin-bottom: 16px; }
+.kategori-filtre button { padding: 6px 12px; border: 1px solid #ccc; background: white; border-radius: 16px; cursor: pointer; }
+.kategori-filtre button.aktif { background: var(--renk-ana); color: white; border-color: var(--renk-ana); }
+
+.buton { padding: 8px 14px; border: none; border-radius: 6px; cursor: pointer; font-size: 14px; }
+.buton-birincil { background: var(--renk-ana); color: white; }
+.buton-ikincil { background: #e0e0e0; }
+.buton-tehlike { background: var(--renk-tehlike); color: white; }
+.buton:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.sepet-listesi { list-style: none; padding: 0; }
+.sepet-satiri { display: flex; gap: 12px; align-items: center; background: white; padding: 8px 12px; margin-bottom: 8px; border-radius: 6px; }
+.sepet-satiri input { width: 60px; }
+.sepet-ozeti { background: white; padding: 12px; border-radius: 6px; margin: 16px 0; }
+.genel-toplam { font-weight: 700; font-size: 18px; }
+
+.urun-detay img { max-width: 400px; border-radius: 8px; display: block; margin: 12px 0; }
+.hata { color: var(--renk-tehlike); }
