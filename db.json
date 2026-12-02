@@ -1,0 +1,22 @@
+{
+  "kategoriler": [
+    { "id": "1", "ad": "Kırtasiye", "slug": "kirtasiye" },
+    { "id": "2", "ad": "Elektronik", "slug": "elektronik" },
+    { "id": "3", "ad": "Ev", "slug": "ev" }
+  ],
+  "urunler": [
+    { "id": "1", "ad": "Kalem", "fiyat": 25, "stok": 120, "kategori": "kirtasiye", "etiketler": ["indirim"], "gorsel": "https://picsum.photos/seed/kalem/300/200", "aciklama": "Mavi tükenmez kalem." },
+    { "id": "2", "ad": "Defter", "fiyat": 40, "stok": 3, "kategori": "kirtasiye", "etiketler": [], "gorsel": "https://picsum.photos/seed/defter/300/200", "aciklama": "A4 kareli defter, 80 yaprak." },
+    { "id": "3", "ad": "Silgi", "fiyat": 10, "stok": 0, "kategori": "kirtasiye", "etiketler": ["yeni"], "gorsel": "https://picsum.photos/seed/silgi/300/200", "aciklama": "Beyaz yumuşak silgi." },
+    { "id": "4", "ad": "Kulaklık", "fiyat": 750, "stok": 15, "kategori": "elektronik", "etiketler": ["indirim", "cok-satan"], "gorsel": "https://picsum.photos/seed/kulaklik/300/200", "aciklama": "Kablosuz kulak üstü kulaklık." },
+    { "id": "5", "ad": "Mouse", "fiyat": 320, "stok": 0, "kategori": "elektronik", "etiketler": [], "gorsel": "https://picsum.photos/seed/mouse/300/200", "aciklama": "Optik kablosuz mouse." },
+    { "id": "6", "ad": "Klavye", "fiyat": 1250, "stok": 8, "kategori": "elektronik", "etiketler": ["yeni"], "gorsel": "https://picsum.photos/seed/klavye/300/200", "aciklama": "Mekanik klavye, Türkçe Q." },
+    { "id": "7", "ad": "Kupa", "fiyat": 90, "stok": 40, "kategori": "ev", "etiketler": ["cok-satan"], "gorsel": "https://picsum.photos/seed/kupa/300/200", "aciklama": "Seramik kupa, 350 ml." },
+    { "id": "8", "ad": "Masa Lambası", "fiyat": 480, "stok": 5, "kategori": "ev", "etiketler": [], "gorsel": "https://picsum.photos/seed/lamba/300/200", "aciklama": "LED masa lambası, 3 ışık modu." }
+  ],
+  "kuponlar": [
+    { "id": "1", "kod": "HOSGELDIN", "oran": 10, "aktif": true },
+    { "id": "2", "kod": "YAZ25", "oran": 25, "aktif": false }
+  ],
+  "siparisler": []
+}
