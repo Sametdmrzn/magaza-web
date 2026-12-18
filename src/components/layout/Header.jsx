@@ -8,7 +8,7 @@ export default function Header() {
   return (
     <header className="header">
       <Link to="/" className="logo">
-        Mini Mağza
+        Mini Mağaza
       </Link>
       <nav>
         <Link to="/sepet" className="sepet-link">
